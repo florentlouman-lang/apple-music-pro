@@ -1,0 +1,1 @@
+/* Placeholder app.js – Replace with full version */
